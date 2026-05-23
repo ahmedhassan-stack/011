@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا | شركة نقل أثاث</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <span>نقل</span><span>أثاث</span>
+            </a>
+            <nav class="main-nav" aria-label="التنقل الرئيسي">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="gallery.html">معرض الأعمال</a></li>
+                    <li><a href="contact.html" class="active">اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>تواصل معنا</h1>
+                <p>يسعدنا سماعك. اطلب عرض سعر أو استفسر عن خدماتنا</p>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container contact-grid">
+                <div class="contact-info">
+                    <h2 class="section-title">معلومات التواصل</h2>
+                    <ul class="contact-list">
+                        <li>
+                            <span class="contact-icon">📞</span>
+                            <div>
+                                <strong>الهاتف</strong>
+                                <span>0512345678</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <strong>البريد الإلكتروني</strong>
+                                <span>info@naql-athath.com</span>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <strong>العنوان</strong>
+                                <span>الرياض، المملكة العربية السعودية<br>شارع الملك فهد، حي العليا</span>
+                            </div>
+                        </li>
+                    </ul>
+                    <div class="working-hours">
+                        <h3>⏰ ساعات العمل</h3>
+                        <ul>
+                            <li><span>السبت - الخميس:</span> 8 صباحاً - 10 مساءً</li>
+                            <li><span>الجمعة:</span> 2 ظهراً - 9 مساءً</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <h2 class="section-title">أرسل استفسارك</h2>
+                    <form id="contactForm" action="#" method="POST">
+                        <div class="form-group">
+                            <label for="name">الاسم الكامل</label>
+                            <input type="text" id="name" name="name" placeholder="أدخل اسمك" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">البريد الإلكتروني</label>
+                            <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">رقم الهاتف</label>
+                            <input type="tel" id="phone" name="phone" placeholder="05xxxxxxxx">
+                        </div>
+                        <div class="form-group">
+                            <label for="service">نوع الخدمة</label>
+                            <select id="service" name="service">
+                                <option value="">اختر الخدمة...</option>
+                                <option value="منزلي">نقل منزلي</option>
+                                <option value="مكتبي">نقل مكتبي</option>
+                                <option value="فك وتركيب">فك وتركيب</option>
+                                <option value="تغليف">تغليف فقط</option>
+                                <option value="تخزين">تخزين</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">الرسالة</label>
+                            <textarea id="message" name="message" rows="4" placeholder="اكتب استفسارك هنا..."></textarea>
+                        </div>
+                        <button type="submit" class="btn form-btn">إرسال</button>
+                    </form>
+                    <div id="formFeedback" class="form-feedback"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="map-placeholder">
+            <div class="container">
+                <h2 class="section-title">موقعنا</h2>
+                <div class="map-box">
+                    <div class="fake-map">
+                        <div class="map-pin">📍</div>
+                        <span>الرياض، حي العليا</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4>نقل أثاث</h4>
+                <p>نقل آمن وسريع لجميع احتياجاتك.</p>
+            </div>
+            <div class="footer-col">
+                <h4>روابط سريعة</h4>
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="gallery.html">معرض الأعمال</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>تواصل معنا</h4>
+                <p>الرياض، المملكة العربية السعودية</p>
+                <p>هاتف: 0512345678</p>
+                <p>بريد: info@naql-athath.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 نقل أثاث. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+</body>
+</html>
